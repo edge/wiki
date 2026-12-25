@@ -31,3 +31,4 @@ You can find $EDGE on the following platforms:
 * $EDGE on CoinMarketCap: [ed.ge/coinmarketcap](https://ed.ge/coinmarketcap)
 * $EDGE on CoinGecko: [ed.ge/coingecko](https://ed.ge/coingecko)
 * $EDGE on KyberSwap: [ed.ge/kyberswap](https://ed.ge/kyberswap)
+* [$EDGE swap pairs on Bitpont](https://www.bitpont.com/swap/pairs/ethereum/0x4ec1b60b96193a64acae44778e51f7bff2007831/) (Ethereum contract shown above)
